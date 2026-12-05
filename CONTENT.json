@@ -1,0 +1,287 @@
+{
+  "site": {
+    "title": "Macaw Studios Inc.",
+    "tagline": "Macaw Studios is a Toronto-based production company focused on bringing Canada’s best comedy to the world.",
+    "url": "https://www.macawstudios.com",
+    "ogDescription": "Macaw Studios is a Toronto based production company focused on bringing comedy to the world",
+    "fonts": {
+      "headings": "Dosis",
+      "body": "Roboto"
+    },
+    "colors": {
+      "bg": "#FFFFFF",
+      "text": "#111111",
+      "muted": "#5c5757",
+      "heading": "#050000",
+      "footerBg": "#000000",
+      "footerText": "#ffffff"
+    }
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "RELEASES",
+      "href": "/releases"
+    },
+    {
+      "label": "PROJECTS",
+      "href": "/projects"
+    },
+    {
+      "label": "CONTACT",
+      "href": "/contact"
+    }
+  ],
+  "socials": [
+    {
+      "name": "YouTube",
+      "href": "https://www.youtube.com/channel/UCc2EbCv5E7g88LhW2qTlbpQ"
+    },
+    {
+      "name": "Instagram",
+      "href": "http://instagram.com/macawstudios"
+    },
+    {
+      "name": "Facebook",
+      "href": "https://www.facebook.com/MacawStudiosInc"
+    },
+    {
+      "name": "TikTok",
+      "href": "https://www.tiktok.com/@macaw.studios"
+    },
+    {
+      "name": "X",
+      "href": "https://x.com/Macaw_Studios"
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Morgan Flood",
+      "email": "morgan@macawstudios.com"
+    },
+    {
+      "name": "Millan Curry-Sharples",
+      "email": "millan@macawstudios.com"
+    }
+  ],
+  "releases": [
+    {
+      "sortOrder": 1,
+      "title": "Mark Forward Presents...Mark Forward",
+      "href": "https://found.ee/markforward",
+      "image": "/images/mark-forward.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1545152502198-JAOHVDG1LSWFINXYBLGR/MarkForward_AlbumCover.jpg"
+    },
+    {
+      "sortOrder": 2,
+      "title": "Dave Merheje - Good Friend Bad Grammar",
+      "href": "https://found.ee/goodfriendbadgrammar",
+      "image": "/images/dave-merheje-good-friend-bad-grammar.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1602554230817-RSHDVGAUY1KAPSN4KDTI/Dave_Merheje-GFBG-Album+Cover.jpg"
+    },
+    {
+      "sortOrder": 3,
+      "title": "Scott Thompson - Not a Fan",
+      "href": "https://found.ee/notafan",
+      "image": "/images/scott-thompson-not-a-fan.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1545152481672-73D6IG3HNQAOL44SKZ10/scott_album+cover.jpg"
+    },
+    {
+      "sortOrder": 4,
+      "title": "Mike Rita - Child of the 90's",
+      "href": "https://found.ee/childofthe90s",
+      "image": "/images/mike-rita-child-of-the-90s.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1747398813365-8F3I8YT3EV02QJSK3UY7/MikeRita_ChildOfThe90s+Album+Cover+FINAL.jpg"
+    },
+    {
+      "sortOrder": 5,
+      "title": "Graham Chittenden - Defeated",
+      "href": "https://found.ee/defeated",
+      "image": "/images/graham-chittenden-defeated.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1554994524547-0YCMVP9OT6YLXOPHE8AU/Graham+Chittenden+-+defeated_cover_300dpi10x10+FINAL.jpg"
+    },
+    {
+      "sortOrder": 6,
+      "title": "Mike Rita - Pot Comic",
+      "href": "https://found.ee/potcomic",
+      "image": "/images/mike-rita-pot-comic.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1554993431295-MDZCBZ2MUU1AQFEKENQG/Mike+Rita+-+POT+COMIC+-+Album+Cover+FINAL.jpg"
+    },
+    {
+      "sortOrder": 7,
+      "title": "Chris Robinson - Gut Bussa Vol. 1",
+      "href": "https://found.ee/gutbussa",
+      "image": "/images/chris-robinson-gut-bussa.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1587159240328-EMMIR0J9MNYKAZOKFBIC/CHRIS+ROBINSON+COVER+FINAL.jpg"
+    },
+    {
+      "sortOrder": 8,
+      "title": "Rob Bebenek - Everything Is Fine",
+      "href": "https://found.ee/everythingisfine-2",
+      "image": "/images/rob-bebenek-everything-is-fine.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1594865793869-A3YE05JVBWKXL6R90V3B/Rob+Bebenek_Everything+is+Fine_ALBUM+COVER_3000x3000px.jpg"
+    },
+    {
+      "sortOrder": 9,
+      "title": "Sandra Battaglini - Take it Ease",
+      "href": "https://found.ee/takeitease",
+      "image": "/images/sandra-battaglini-take-it-ease.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1663774067073-9MXUU0O828E37BSIISCI/Sandra+Battaglini+-+Take+It+Ease+-+Album+Cover.jpg"
+    },
+    {
+      "sortOrder": 10,
+      "title": "Dave Merheje - Miseducation of a F**kboi",
+      "href": "https://found.ee/miseducationofafuckboi",
+      "image": "/images/dave-merheje-miseducation.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1672695716321-4M9PGR5IX3MUJU8VF514/Dave+Merheje+-+Miseducation+of+a+F**kboi+-+Album+Cover.jpg"
+    },
+    {
+      "sortOrder": 11,
+      "title": "Nitish Sakhuja - Person",
+      "href": "https://found.ee/Person-1",
+      "image": "/images/nitish-sakhuja-person.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1675447159317-Y20GNN9BKRLJ5MS4IQ9F/Nitish+Sakhuja+-+Album+Cover+FINAL.jpg"
+    },
+    {
+      "sortOrder": 12,
+      "title": "Frank Spadone - Live at the Paradise",
+      "href": "https://found.ee/liveattheparadise",
+      "image": "/images/frank-spadone-live-at-the-paradise.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1693943121154-9ELKII33KK9TEN09XP1J/Frank+Spadone+-+Live+at+the+Paradise+-+Album+Cover.jpg"
+    },
+    {
+      "sortOrder": 13,
+      "title": "Paul Thompson - Horny",
+      "href": "https://found.ee/horny-1",
+      "image": "/images/paul-thompson-horny.jpeg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1695998260463-GIP0MSGHSPZNC1U1BYIW/Paul+Thompson+-+Horny+-+Album+Cover.jpeg"
+    },
+    {
+      "sortOrder": 14,
+      "title": "Mike Rita - Live in Toronto",
+      "href": "https://found.ee/LiveinToronto",
+      "image": "/images/mike-rita-live-in-toronto.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1699127030554-SJXOGS69VR9L367KNHFT/Mike+Rita+-+Live+in+Toronto+-+Album+Cover+FINAL.jpg"
+    },
+    {
+      "sortOrder": 15,
+      "title": "Shaun Majumder - Cool Dad",
+      "href": "https://found.ee/CoolDad",
+      "image": "/images/shaun-majumder-cool-dad.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1721336951870-JE8FCUHCS8ER5JKRXW7I/COOL+DAD+Album+Cover_v3.jpg"
+    },
+    {
+      "sortOrder": 16,
+      "title": "Matt Wright - Live at the Majestic",
+      "href": "https://found.ee/LiveattheMajestic",
+      "image": "/images/matt-wright-live-at-the-majestic.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1734478683807-DPNWLCVJX67Q7D9G6CEJ/Matt+Wright+-+Live+At+The+Majestic.jpg"
+    },
+    {
+      "sortOrder": 17,
+      "title": "Mike Rita - Reets",
+      "href": "https://found.ee/Reets-2",
+      "image": "/images/mike-rita-reets.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1744338389604-OOPSVAVW1ITC3FUT4MAU/Mike+Rita+-+REETS+album+cover+w+border.jpg"
+    },
+    {
+      "sortOrder": 18,
+      "title": "Anesti Danelis - This Show Will Change Your Life",
+      "href": "https://found.ee/ThisShowWillChangeYourLife",
+      "image": "/images/anesti-danelis-this-show.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1741307692326-N5Y4KFXCXRE63JGJ3HBJ/Anesti+Danelis+-+This+Show+Will+Change+Your+Life+-++Album+Cover+FINAL.jpg"
+    },
+    {
+      "sortOrder": 19,
+      "title": "Dan Guiry - Rock Hard",
+      "href": "https://found.ee/RockHard",
+      "image": "/images/dan-guiry-rock-hard.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1753069674987-DK4KUCB6UZNWU7ENPIHE/Dan+Guiry_Rock+Hard_AlbumCover+copy.jpg"
+    },
+    {
+      "sortOrder": 20,
+      "title": "Chris Robinson - Unruly",
+      "href": "https://found.ee/unruly",
+      "image": "/images/chris-robinson-unruly.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1758397399410-9LLZIMJH59UGWOB83QY2/Chris+Robinson+-+Unruly+-+Album+Cover.jpg"
+    },
+    {
+      "sortOrder": 21,
+      "title": "Dave Merheje - Dawud",
+      "href": "https://found.ee/Dawud-1",
+      "image": "/images/dave-merheje-dawud.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1761166864684-EKGTV2P7OANPIR5WJER8/Dave+Merheje+-+Dawud+-+Album+Cover.jpg"
+    },
+    {
+      "sortOrder": 22,
+      "title": "Chris Locke - Tiki Madness",
+      "href": "https://found.ee/TikiMadness",
+      "image": "/images/chris-locke-tiki-madness.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1770604501665-8IFM61GS353724CGPM3A/Chris+Locke+-+Tiki+Madness+-+Album+Cover+SQUARE.jpg"
+    },
+    {
+      "sortOrder": 23,
+      "title": "Shaun Majumder - Born Again New Canadian",
+      "href": "https://found.ee/BornAgainNewCanadian",
+      "image": "/images/shaun-majumder-born-again.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1782952985299-EWH0AAJ4W9TGQUOPGMB8/Shaun+Majumder+-+Born+Again+New+Canadian+ALBUM+COVER.jpg"
+    },
+    {
+      "sortOrder": 24,
+      "title": "Moe Ismail - Brohamed",
+      "href": "https://found.ee/Brohamed",
+      "image": "/images/moe-ismail-brohamed.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1793393614188-A2Z96FDGRKUWCC4CICGS/Brohamed+Album+Cover+Macaw+Logo+%28Pix%29.png"
+    },
+    {
+      "sortOrder": 25,
+      "title": "Premeires Dec 4",
+      "href": "https://www.youtube.com/watch?v=VcxJNI0WWvM",
+      "image": "/images/mike-rita-live-at-the-danforth.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1796057690724-7TK7RUB5F0HXIYAX5JGP/Mike+Rita+-+Live+at+the+Danforth+-+Album+Cover+Square.jpg"
+    }
+  ],
+  "projects": [
+    {
+      "sortOrder": 1,
+      "title": "Digital Publication",
+      "href": "https://www.thecomedytribune.com/articles",
+      "image": "/images/comedy-tribune.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1595272165786-PT78WM347SU2DMDCGNNQ/ComedyTribuneLogo_Square+w+stroke.jpg"
+    },
+    {
+      "sortOrder": 2,
+      "title": "Digital Content",
+      "href": "https://www.swearnet.com/shows/break-time/seasons/1",
+      "image": "/images/break-time.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1698010403422-4NBLWBTRQKM0HYSUT1VX/Break+Time_SQUARE.jpg"
+    },
+    {
+      "sortOrder": 3,
+      "title": "Digital Content",
+      "href": "https://www.youtube.com/c/MikeRita/featured",
+      "image": "/images/mike-rita-weed-reviews.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1603056365415-322XIYKAIDPK6HZR2J9E/Weed+Reviews+THUMB.jpg"
+    },
+    {
+      "sortOrder": 4,
+      "title": "Online Store",
+      "href": "http://greetingsfromstewart.co.uk",
+      "image": "/images/greetings-from-stewart.jpg",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5c191e0ecef3726693f59458/1774391874014-6EOUQVXQHLY5A77DU9WK/logo+centred+on+large+bg.jpg"
+    }
+  ],
+  "omitPages": [
+    "/videos",
+    "/mike-rita"
+  ],
+  "notes": {
+    "premiereTypo": "Live site caption is 'Premeires Dec 4' (typo). Replica should keep current title unless updated in admin. After premiere, change via admin to Mike Rita - Live at the Danforth and keep YouTube link.",
+    "gfsUrl": "Live site still links to http://greetingsfromstewart.co.uk — replicate as-is; easy to change in admin.",
+    "noSearch": "Do not replicate Squarespace header search.",
+    "noContactForm": "Contact page is emails only, no form."
+  }
+}
